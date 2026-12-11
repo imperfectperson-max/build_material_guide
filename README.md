@@ -1,14 +1,9 @@
-# 🏗️ Building Materials Price Intelligence Platform (Locked for Honours, ml research and experimentation is primed for this System)
-
+# 🏗️ Building Materials Price Intelligence Platform
 [![Project Status](https://img.shields.io/badge/status-in%20development-yellow.svg)](https://github.com/imperfectperson-max/build_material)
 [![License](https://img.shields.io/badge/license-TBD-blue.svg)](LICENSE)
 [![Tech Stack](https://img.shields.io/badge/stack-Full--Stack%20%7C%20ML-orange.svg)](#technology-stack)
 
 > A Machine Learning-Driven Web and Mobile System for Price Forecasting and Supplier Comparison
-
-**Informatics 3 Project** | Academy of Computer Science & Software Engineering  
-**Duration:** 13 Weeks (March 9 - June 9, 2026)  
-**Team Size:** 4 Members
 
 ---
 
